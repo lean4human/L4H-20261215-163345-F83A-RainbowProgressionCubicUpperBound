@@ -9,5 +9,37 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-163345-F83A-RainbowProgressionCubicUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "eef4cb5a496d8ac017387165675fb9feeb3a13084ed88c567792f4847f3eab6a",
+      "source": {
+        "revision": "702ed049df4958c0f00a670bad28aafcc9cab461",
+        "path": "README.md",
+        "sha256": "a18936db3b6e397d0b501b6dc96a2896895c2af6f579016bf1446580d010aa94",
+        "authors": [
+          "Jacob Fox",
+          "Veselin Jungić",
+          "Mohammad Mahdian",
+          "Jaroslav Nešetřil",
+          "Radoš Radoičić"
+        ],
+        "locator": "Open Problem Garden, node 426, Discussion, second paragraph, JLMNR upper bound",
+        "prior_credit": "The Garden credits Jacob Fox, Veselin Jungić, Mohammad Mahdian, Jaroslav Nešetřil and Radoš Radoičić. Their paper lists Jacob Fox as Jacob Licht."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $k\\ge 3$, the threshold exists and satisfies $T_k\\le k(k-1)^2/2$.",
+          "title": "A cubic upper bound for the rainbow progression threshold",
+          "value": "The explicit bound gives an existence theorem for each length. It complements the lower bound and retains the small cases omitted by asymptotic estimates."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge 3$，颜色阈值存在且满足 $T_k\\le k(k-1)^2/2$。",
+          "title": "全异色等差数列颜色阈值的三次上界",
+          "value": "这个显式上界保证每个长度都有有限的阈值，并保留渐近估计无法单独覆盖的小参数。"
+        }
+      }
+    }
+  }
 }
